@@ -73,10 +73,14 @@ For example:
 
 > wget https://www.python.org/ftp/python/3.9.0/Python-3.9.0.tgz
 
-> sudo tar zxf Python-3.8.0.tgz
-> cd Python-3.8.0
+> sudo tar zxf Python-3.9.0.tgz
+
+> cd Python-3.9.0
+
 > sudo ./configure --enable-optimizations
+
 > sudo make -j 4
+
 > sudo make altinstall
 
 3. Verify python 3:
@@ -88,6 +92,7 @@ For example:
 1. Install it:
 
 > sudo apt update
+
 > sudo apt install git
 
 2. Verify it:
@@ -108,6 +113,7 @@ For example:
 2. Clone the repo in snacks directory:
 
 > cd snacks
+
 > git clone git@github.com:SnackChain/SnackPi.git
 
 ### Run main file
