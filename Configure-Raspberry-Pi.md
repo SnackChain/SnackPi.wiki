@@ -83,7 +83,7 @@ For example:
 
 > python3 --version
 
-### Install Git in the Raspberry
+### Install Git in the Raspberry:
 
 1. Install it:
 
@@ -94,16 +94,12 @@ For example:
 
 > git --version
 
-### Install PIP
+### Install pip3 in the Raspberry:
 
 1. Install pip: 
 > sudo apt install python3-pip
 
-### Install dependencies
-
-> pip3 install requests
-
-### Clone SnackPi repo in the Raspberry
+### Clone SnackPi repo in the Raspberry:
 
 1. Create a new folder:
 
@@ -117,3 +113,8 @@ For example:
 ### Run main file
 
 > python3 main.py
+
+### Install dependencies in the Raspberry:
+
+1. You will see that some dependencies are missing, install them with pip3 like this:
+> pip3 install requests
