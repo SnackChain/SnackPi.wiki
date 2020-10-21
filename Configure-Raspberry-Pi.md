@@ -17,7 +17,7 @@ Note: You will need a monitor with HDMI and an usb keyboard for this set up.
 
 ### Setup WiFi
 
-* Follow official guide (Using raspi-config): [WiFi setup guide](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
+* Follow official guide. The easiest way is by following 'Using raspi-config' section: [WiFi setup guide](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
 
 ### Enable SSH
 
