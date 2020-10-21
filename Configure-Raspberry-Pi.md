@@ -27,7 +27,8 @@ Note: You will need a monitor with HDMI and an usb keyboard for this set up.
 
 * At this point, you can connect the raspberry through ssh from your computer, but for that, you need to know raspberry IP address
 
-1. In Raspberry type: < hostname -I
+1. In Raspberry type:
+< hostname -I
 2. You will see the raspberry IP, now in your computer type:
 > ssh pi@ip_address
 
