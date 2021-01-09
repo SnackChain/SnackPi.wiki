@@ -41,10 +41,9 @@ We need some libraries to make it work, these is how we can install them:
 1. Open Arduino and select the ESP-32 serial port.
 2. Open the serial monitor (magnifying glass in top-right corner) and select **Carriage return** and **115200 baud**
 3. Copy-paste the next lines by one by one in the text field and press return after each line.
-`import network
-sta_if = network.WLAN(network.STA_IF)
-
-sta_if.active(True)
+`import network`
+`sta_if = network.WLAN(network.STA_IF)`
+`sta_if.active(True)`
 
 sta_if.connect('**write here the name of your wifi network**', '**write here the password of your wifi network**')`
 import upip
