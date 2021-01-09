@@ -79,6 +79,6 @@ Clone [SnackPi](https://github.com/SnackChain/SnackPi) in your computer (or just
 `ampy put <replace with the path to SnackPi project>/project/provider`
 
 ## See it working
-To see the logs while the ESP-32 is working, just open again the Arduino terminal
+To see the logs while the ESP-32 is working, just open again the Arduino serial moinitor.
 
 > Note: every time you close and open the Arduino serial monitor will run main.py file
