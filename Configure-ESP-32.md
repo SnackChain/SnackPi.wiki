@@ -58,7 +58,7 @@ We need some libraries to make it work, these is how we can install them:
 
 `upip.install('urequests')`
 
-4. Close the serial monitor and return to terminal and write
+4. Close the serial monitor, return to terminal and write
 
 `ampy rm lb/time.py`
 
