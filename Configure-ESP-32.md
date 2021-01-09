@@ -41,23 +41,39 @@ We need some libraries to make it work, these is how we can install them:
 1. Open Arduino and select the ESP-32 serial port.
 2. Open the serial monitor (magnifying glass in top-right corner) and select **Carriage return** and **115200 baud**
 3. Copy-paste the next lines by one by one in the text field and press return after each line.
+
 `import network`
+
 `sta_if = network.WLAN(network.STA_IF)`
+
 `sta_if.active(True)`
 
-sta_if.connect('**write here the name of your wifi network**', '**write here the password of your wifi network**')`
-import upip
-upip.install('micropython-schedule')
-upip.install('micropython-functools')
-upip.install('urequests')
+`sta_if.connect('**write here the name of your wifi network**', '**write here the password of your wifi network**')`
+
+`import upip`
+
+`upip.install('micropython-schedule')`
+
+`upip.install('micropython-functools')`
+
+`upip.install('urequests')`
+
 4. Close the serial monitor and return to terminal and write
+
 `ampy rm lb/time.py`
 
 ## Upload files
+
 Clone [SnackPi](https://github.com/SnackChain/SnackPi) in your computer (or just download it) and write the next lines one by one in the terminal
-`ampy put <replace with the path to SnackPi project>/project/constants.py
-ampy put <replace with the path to SnackPi project>/project/handler
-ampy put <replace with the path to SnackPi project>/project/main.py
-ampy put <replace with the path to SnackPi project>/project/manager
-ampy put <replace with the path to SnackPi project>/project/model
-ampy put <replace with the path to SnackPi project>/project/provider`
+
+`ampy put <replace with the path to SnackPi project>/project/constants.py`
+
+`ampy put <replace with the path to SnackPi project>/project/handler`
+
+`ampy put <replace with the path to SnackPi project>/project/main.py`
+
+`ampy put <replace with the path to SnackPi project>/project/manager`
+
+`ampy put <replace with the path to SnackPi project>/project/model`
+
+`ampy put <replace with the path to SnackPi project>/project/provider`
