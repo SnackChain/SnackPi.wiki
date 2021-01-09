@@ -14,9 +14,7 @@ There are different ways to communicate with the ESP-32 one of them is **ampy**,
 `pip install adafruit-ampy`
 
 
-***
-Note: if you don't have a python environment, you could install it with `sudo pip3 install adafruit-ampy` or `sudo pip install adafruit-ampy` but we strongly recommend to have a a python environment, you can see how to setup one [here](https://www.youtube.com/watch?v=28eLP22SMTA)
-***
+> Note: if you don't have a python environment, you could install it with `sudo pip3 install adafruit-ampy` or `sudo pip install adafruit-ampy` but we strongly recommend to have a a python environment, you can see how to setup one [here](https://www.youtube.com/watch?v=28eLP22SMTA)
 
 Once ampy is installed, you could try your connection by writing this in your terminal:
 
@@ -24,14 +22,12 @@ Once ampy is installed, you could try your connection by writing this in your te
 
 If you have problems, you could try increasing delay time `-d 1` to 2 seconds `-d 2`
 
-***
-Note: in order to don't have to write port and delay every time, you could save those parameters as environmental variables. You can do that in MacOS by tapping this in the terminal
+> Note: in order to don't have to write port and delay every time, you could save those parameters as environmental variables. You can do that in MacOS by tapping this in the terminal
 
-`export AMPY_PORT=/dev/tty.usbserial-0001`
-`export AMPY_DELAY=1`
+> `export AMPY_PORT=/dev/tty.usbserial-0001`
+> `export AMPY_DELAY=1`
 
-Don't forget to change the port yo your port
-***
+Don't forget to change the port to your port
 
 You can see all the ampy options with
 
