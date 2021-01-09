@@ -25,6 +25,7 @@ If you have problems, you could try increasing delay time `-d 1` to 2 seconds `-
 > Note: in order to don't have to write port and delay every time, you could save those parameters as environmental variables. You can do that in MacOS by tapping this in the terminal
 
 > `export AMPY_PORT=/dev/tty.usbserial-0001`
+
 > `export AMPY_DELAY=1`
 
 Don't forget to change the port to your port
@@ -42,7 +43,9 @@ We need some libraries to make it work, these is how we can install them:
 3. Copy-paste the next lines by one by one in the text field and press return after each line.
 `import network
 sta_if = network.WLAN(network.STA_IF)
+
 sta_if.active(True)
+
 sta_if.connect('**write here the name of your wifi network**', '**write here the password of your wifi network**')`
 import upip
 upip.install('micropython-schedule')
