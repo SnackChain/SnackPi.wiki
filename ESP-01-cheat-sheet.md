@@ -1,5 +1,3 @@
-# ESP-01 cheat sheet
-
 ## Pinout
 
 ![ESP-01 pinout](https://diyprojects.io/media/2020/09/xesp01-esp01s-pinout-esp8266ex.jpg.pagespeed.ic.MuO_flV4Yu.webp)
