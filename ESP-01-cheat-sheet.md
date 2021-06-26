@@ -5,6 +5,7 @@
 UART mode (upload program)
 - GPIO0 LOW (ground)
 - GPIO2 HIGH (unplugged)
+- Ch_PD 3.3V
 
 Flash mode
 - GPIO0 HIGH (unplugged)
