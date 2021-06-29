@@ -125,3 +125,14 @@ For example:
 
 1. You will see that some dependencies are missing, install them with pip3 like this:
 > pip3 install requests
+
+### Setup Zeroconf/Bonjour:
+
+> sudo apt-get update
+> sudo apt-get install libnss-mdns
+
+#### Change default hostname:
+Change name in
+> sudo nano /etc/hostname
+Change name in last line of:
+> sudo nano /etc/hosts
