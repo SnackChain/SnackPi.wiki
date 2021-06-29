@@ -129,10 +129,12 @@ For example:
 ### Setup Zeroconf/Bonjour:
 
 > sudo apt-get update
+
 > sudo apt-get install libnss-mdns
 
 #### Change default hostname:
 Change name in
 > sudo nano /etc/hostname
+
 Change name in last line of:
 > sudo nano /etc/hosts
